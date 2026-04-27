@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (large CSVs — don't upload)
+*.csv
+*.xlsx
+data/
+
+# VS Code settings
+.vscode/
+
+# Anaconda
+*.conda
